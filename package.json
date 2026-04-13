@@ -1,0 +1,25 @@
+{
+  "name": "sdlc-mcp",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server for Software Development Life Cycle workflows",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "sdlc-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
